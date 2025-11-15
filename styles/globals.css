@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  @apply bg-black text-white antialiased;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Generic card */
+.card {
+  @apply bg-white/5 border border-white/10 rounded-2xl;
+}
+
+/* Muted card with padding – used in Story, SocialProof, Pricing, etc. */
+.card-muted {
+  @apply bg-white/5 border border-white/10 rounded-2xl p-6;
+}
+
+.section-label {
+  @apply text-emerald-400 font-medium tracking-wide text-base sm:text-lg;
+}
+
+html {
+  scroll-behavior: smooth;
+}
